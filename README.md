@@ -10,7 +10,6 @@ Online reporting application to generate reports from JMeter(Taurus), Locust and
 * Detailed performance report
 * Test run comparison
 * Performance regression alerts
-* Performance insights
 * [and more](https://jtlreporter.com/docs/introduction/features).
 
 ## Used By
