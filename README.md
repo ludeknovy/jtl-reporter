@@ -36,6 +36,9 @@ Online reporting application to generate reports from JMeter(Taurus), Locust and
 ## Documentation 📖
 For additional information please refer to the [documentation](https://jtlreporter.com/docs/).
 
+## PerfStation
+JtlReporter remains open source and continues to be maintained. Alongside it, I'm building [PerfStation](https://perfstation.com) — a separate self-hosted tool for JMeter, k6, and Locust. While JtlReporter focuses on test reporting, PerfStation goes deeper into automated analysis of your test data, with detectors for regressions, anomalies, and capacity behavior. It's currently in public beta and includes a free edition.
+
 ## Analytics 
 Currently, the following metrics are collected:
  * every 6 hours the backend application sends an event that the instance is alive
