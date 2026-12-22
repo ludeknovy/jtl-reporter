@@ -1,4 +1,4 @@
-doversion: '2.1'
+version: '2.1'
 
 ## !!! Warning if you are upgrading from v4 !!!
 ## Please make sure you back up your data before the upgrade.
